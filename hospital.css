@@ -299,11 +299,21 @@ button[class ^= navbar]:hover{
             justify-content: center;
 }
 .header-inner-right{
-    margin-top: 6rem;
+    margin-top: 1rem;
+}
+.job{
+    /* margin-top: 5%; */
+    height: 85%;
+}
+.best{
+    margin-top: -5%;
 }
 .header-inner-right img{
     max-width: 520px;
     margin: 0 auto;
+}
+.about{
+    margin-top: -5%;
 }
 
 /* about section */
@@ -721,7 +731,21 @@ button[class ^= navbar]:hover{
     background-color: var(--light-color);
     color: var(--fros-blue-color);
 }
-
+.hos{
+    margin-top:-9%;
+}
+.hospital{
+    margin-top:-9%;
+}
+.staff{
+    margin-top:-5%;
+}
+.last{
+    margin-top:-5%;
+}
+.hos p{
+    margin-top: -5%;
+}
 
 
 
